@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#FFB6D9" />
+<title>もしもの自分｜あの時の選択で、人生はどう変わっていた？</title>
+<meta name="description" content="あの時、別の選択をしていたら？AIがあなたの「もう一つの人生」を描き出します。30秒で、思わずシェアしたくなる結果が手に入る。" />
+<link rel="canonical" href="https://what-if-me.pages.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="もしもの自分 — あの選択を変えていたら、今のあなたは？" />
+<meta property="og:description" content="30秒で診断。AIがあなたの「もう一つの人生」を描き出す。" />
+<meta property="og:image" content="/api/og" />
+<meta property="og:url" content="https://what-if-me.pages.dev/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="もしもの自分" />
+<meta name="twitter:description" content="あの時の選択で、人生はどう変わっていた？AIが描き出す。" />
+<meta name="twitter:image" content="/api/og" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🫧%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="/styles.css" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PLACEHOLDER"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PLACEHOLDER', { anonymize_ip: true });
+</script>
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+  </div>
+
+  <header class="topbar">
+    <a href="/" class="logo" aria-label="もしもの自分">
+      <span class="logo-icon">🫧</span>
+      <span class="logo-text">もしもの自分</span>
+    </a>
+    <nav>
+      <a href="#how" class="nav-link">使い方</a>
+      <a href="#examples" class="nav-link">例</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="badge puni">🫧 30秒でわかる</div>
+        <h1 class="title">
+          あの時、<br/>
+          <span class="grad">別の選択を</span>していたら？
+        </h1>
+        <p class="lead">
+          AIが「もう一つの人生」を描き出す、<br/>
+          ちょっと泣ける診断。
+        </p>
+
+        <form id="formA" class="card puni-card" novalidate>
+          <div class="step" data-step="1">
+            <label class="qlabel">① 今のあなたを教えて</label>
+            <div class="row">
+              <div class="field">
+                <span class="hint">年齢</span>
+                <input type="number" name="age" min="18" max="99" inputmode="numeric" placeholder="32" required />
+              </div>
+              <div class="field grow">
+                <span class="hint">性別（任意）</span>
+                <select name="gender">
+                  <option value="">回答しない</option>
+                  <option value="女性">女性</option>
+                  <option value="男性">男性</option>
+                  <option value="その他">その他</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <span class="hint">いまの状況をひとこと（5文字以上）</span>
+              <textarea name="currentLife" rows="2" maxlength="280" placeholder="例：都内でIT会社員。仕事は安定してるけど、なんか退屈" required></textarea>
+              <span class="cnt"><span class="cnt-now">0</span>/280</span>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <label class="qlabel">② あの時、あなたは何を選んだ？</label>
+            <div class="chips" data-target="choice">
+              <button type="button" class="chip" data-v="今の会社に就職した">今の会社に就職</button>
+              <button type="button" class="chip" data-v="地元に残ることを選んだ">地元に残った</button>
+              <button type="button" class="chip" data-v="あの人と別れずに結婚した">あの人と結婚</button>
+              <button type="button" class="chip" data-v="安定した仕事を選んだ">安定を選んだ</button>
+              <button type="button" class="chip" data-v="夢を諦めて現実を選んだ">夢を諦めた</button>
+              <button type="button" class="chip" data-v="留学せずに日本に残った">留学せず日本</button>
+            </div>
+            <div class="field">
+              <input type="text" name="choice" maxlength="200" placeholder="自由記述もOK" required />
+            </div>
+          </div>
+
+          <div class="step" data-step="3">
+            <label class="qlabel">③ もし、もう一つの選択をしていたら？</label>
+            <div class="chips" data-target="alternative">
+              <button type="button" class="chip" data-v="海外に飛び出していた">海外に飛び出す</button>
+              <button type="button" class="chip" data-v="あの人に告白していた">あの人に告白</button>
+              <button type="button" class="chip" data-v="起業していた">起業していた</button>
+              <button type="button" class="chip" data-v="夢を諦めずに続けていた">夢を続けた</button>
+              <button type="button" class="chip" data-v="あの会社の内定を受けていた">違う会社へ</button>
+              <button type="button" class="chip" data-v="離婚せずに結婚生活を続けていた">結婚を続けた</button>
+            </div>
+            <div class="field">
+              <input type="text" name="alternative" maxlength="200" placeholder="自由記述もOK" required />
+            </div>
+            <div class="depth">
+              <span class="hint">深さ</span>
+              <label class="radio"><input type="radio" name="depth" value="light" /><span>そっと</span></label>
+              <label class="radio"><input type="radio" name="depth" value="normal" checked /><span>ふつう</span></label>
+              <label class="radio"><input type="radio" name="depth" value="deep" /><span>深く</span></label>
+            </div>
+          </div>
+
+          <button type="submit" class="cta puni-btn" id="submitBtn">
+            <span class="cta-label">もう一つの自分を見る</span>
+            <span class="cta-sub">🫧 約20秒</span>
+          </button>
+          <p class="micro">※ 入力内容は保存されません（共有時のみ匿名で残ります）</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="loading" class="overlay" hidden>
+      <div class="loader">
+        <div class="puni-orb"><div class="puni-orb-i"></div></div>
+        <p class="loader-text" id="loaderText">もう一つの世界線を描いています…</p>
+      </div>
+    </section>
+
+    <section id="result" class="result" hidden>
+      <div class="result-inner">
+        <div class="score-wrap">
+          <div class="score-orb puni" id="scoreOrb">
+            <div class="score-num" id="scoreNum">--</div>
+            <div class="score-lbl">後悔スコア</div>
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="rcard now">
+            <header><span class="tag">いまのわたし</span></header>
+            <h2 id="nowTitle">—</h2>
+            <p id="nowBody">—</p>
+          </article>
+
+          <div class="vs"><span>VS</span></div>
+
+          <article class="rcard ifworld">
+            <header><span class="tag tag-pink">もう一つの世界線</span></header>
+            <h2 id="ifTitle">—</h2>
+            <p id="ifBody">—</p>
+            <div class="proscons">
+              <div class="pros">
+                <h4>💗 手にしたもの</h4>
+                <ul id="prosList"></ul>
+              </div>
+              <div class="cons">
+                <h4>🥀 失ったもの</h4>
+                <ul id="consList"></ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="twist puni-card">
+          <h3>🌀 でも、こんな真実も</h3>
+          <p id="twistBody">—</p>
+        </article>
+
+        <article class="advice puni-card">
+          <h3>💌 今のあなたへ</h3>
+          <p id="adviceBody">—</p>
+        </article>
+
+        <div class="share">
+          <p class="share-lead">この結果、シェアしたら友達も診断したくなるよ</p>
+          <div class="share-btns">
+            <button class="share-btn x-btn puni-btn" id="shareX">𝕏 でシェア</button>
+            <button class="share-btn line-btn puni-btn" id="shareLine">LINE で送る</button>
+            <button class="share-btn copy-btn puni-btn" id="shareCopy">URLをコピー</button>
+          </div>
+          <div class="share-hint">
+            <small>結果ページのURLは <span id="shareUrl">—</span></small>
+          </div>
+        </div>
+
+        <div class="upsell puni-card">
+          <h3>もっと深く知りたい？</h3>
+          <p>この結果をもとに、AIがあなたの<strong>10年後</strong>を5パターン描き出す<strong>ディープ診断</strong>（近日公開）</p>
+          <button class="puni-btn small" id="deepBtn">通知を受け取る</button>
+        </div>
+
+        <button class="puni-btn ghost retry" id="retryBtn">もう一度違う選択で診断する</button>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <h2>使い方は3ステップ</h2>
+      <div class="steps">
+        <div class="step-card puni-card"><span class="num">1</span><h4>今のあなたを入力</h4><p>年齢と、いまの状況をひとこと。</p></div>
+        <div class="step-card puni-card"><span class="num">2</span><h4>あの時の選択を選ぶ</h4><p>選択肢から選ぶか、自由記述で。</p></div>
+        <div class="step-card puni-card"><span class="num">3</span><h4>もう一つの自分を見る</h4><p>AIが描き出す、別の世界線。</p></div>
+      </div>
+    </section>
+
+    <section id="examples" class="examples">
+      <h2>こんな結果が出ます</h2>
+      <div class="ex-grid">
+        <div class="ex puni-card"><div class="ex-q">あの時 起業していたら</div><div class="ex-a">「東京・恵比寿で7人のチームを率いる34歳。年収は2倍だが、休日は消えた」</div></div>
+        <div class="ex puni-card"><div class="ex-q">あの人に告白していたら</div><div class="ex-a">「結婚10年目、子ども2人。穏やかな日々の中で、ふと別の道を夢想する瞬間」</div></div>
+        <div class="ex puni-card"><div class="ex-q">海外に飛び出していたら</div><div class="ex-a">「ベルリンのアパートで、第三言語と格闘する日々。自由と引き換えに、家族との距離」</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <p>© 2026 もしもの自分 / What-If Me</p>
+      <p class="foot-links">
+        <a href="/privacy.html">プライバシー</a> ・
+        <a href="/terms.html">利用規約</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+name = "what-if-me"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "./dist"
+
+# KV for rate limiting & analytics events (will bind on deploy)
+# [[kv_namespaces]]
+# binding = "KV"
+# id = "REPLACE_ON_DEPLOY"
+
+[vars]
+APP_NAME = "What-If Me"
+APP_URL = "https://what-if-me.pages.dev"

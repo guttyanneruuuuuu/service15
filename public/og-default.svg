@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB6D9"/>
+      <stop offset="50%" stop-color="#C5B6FF"/>
+      <stop offset="100%" stop-color="#A6DCFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="160" cy="120" r="120" fill="#fff" opacity="0.4"/>
+  <circle cx="1050" cy="520" r="160" fill="#fff" opacity="0.3"/>
+  <g font-family="-apple-system,'Hiragino Sans','Yu Gothic',sans-serif" fill="#3a2a55" text-anchor="middle">
+    <text x="600" y="240" font-size="72" font-weight="900">もしもの自分</text>
+    <text x="600" y="330" font-size="40" font-weight="700">あの時、別の選択をしていたら？</text>
+    <text x="600" y="420" font-size="28" fill="#5a4a85">AIが描き出す、もう一つの人生 — 30秒で診断</text>
+    <text x="600" y="540" font-size="22" opacity="0.7">what-if-me.pages.dev</text>
+  </g>
+</svg>
